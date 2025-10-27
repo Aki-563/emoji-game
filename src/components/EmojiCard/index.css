@@ -1,0 +1,9 @@
+.emojiContainer {
+  background-color: #ffffff33;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+}

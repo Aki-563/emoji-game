@@ -1,0 +1,49 @@
+.winCard {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+
+.winDetails {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.photo {
+  width: 50%;
+}
+
+.head {
+  font-size: 60px;
+  color: white;
+  font-weight: bold;
+}
+
+.bestScore {
+  margin: 0;
+  font-size: 40px;
+  color: white;
+  font-weight: bold;
+}
+
+.score {
+  margin: 0;
+  font-size: 40px;
+  color: #6a59ff;
+  font-weight: bold;
+}
+
+.button {
+  color: black;
+  background-color: #ffce27;
+  border: none;
+  border-radius: 15px;
+  font-weight: bold;
+  padding: 20px;
+  margin-top: 20px;
+  font-size: 20px;
+}

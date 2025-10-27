@@ -1,0 +1,28 @@
+.nav {
+  display: flex;
+  background-color: #ffffff33;
+  width: 100%;
+  padding: 30px;
+  justify-content: space-between;
+}
+
+.scores {
+  display: flex;
+  width: 250px;
+  justify-content: space-between;
+  margin-right: 30px;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.scoreText {
+  color: #6a59ff;
+}
+.top {
+  color: #6a59ff;
+}

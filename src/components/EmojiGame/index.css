@@ -1,0 +1,132 @@
+.emojiContainer {
+  background-color: #ffffff33;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  height: 200px;
+  width: 200px;
+}
+
+.mainContainer {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  background: linear-gradient(to right, #9796f0, #fbc7d4);
+  overflow-x: hidden;
+}
+
+.emojeesContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 110px;
+  width: 100%;
+  max-width: 1000px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.emojees {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.WinOrLoseCardContainer {
+  display: flex;
+  width: 1000px;
+  margin-top: 110px;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff33;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.listItem {
+  width: 200px;
+  height: 200px;
+}
+
+button {
+  cursor: pointer;
+}
+
+p {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+@media (max-width: 992px) {
+  .emojeesContainer,
+  .WinOrLoseCardContainer {
+    width: 90%;
+  }
+
+  .listItem,
+  .emojiContainer {
+    width: 150px;
+    height: 150px;
+  }
+
+  .head {
+    font-size: 45px;
+  }
+
+  .bestScore,
+  .score {
+    font-size: 30px;
+  }
+
+  .button {
+    padding: 15px;
+    font-size: 18px;
+  }
+}
+
+/* Small screens (below 768px = tablets in portrait) */
+@media (max-width: 768px) {
+  .emojeesContainer {
+    width: 95%;
+  }
+
+  .listItem,
+  .emojiContainer {
+    width: 120px;
+    height: 120px;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .mainContainer {
+    display: none;
+  }
+
+  body::before {
+    content: 'Please play from a laptop 💻';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    font-size: 24px;
+    color: white;
+    background: linear-gradient(to right, #9796f0, #fbc7d4);
+  }
+}
