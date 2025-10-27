@@ -5,14 +5,14 @@ Emoji Game is a fun memory challenge where players must click each emoji only on
 
 🕹️ How to Play
 
-Click each emoji once to earn points.
+*Click each emoji once to earn points.
 
-Don’t click the same emoji twice — or the game resets!
+*Don’t click the same emoji twice — or the game resets!
 
-The emojis shuffle after every click.
+*The emojis shuffle after every click.
 
 💡 Tech Used
 
-React JS
+*React JS
 
-HTML, CSS, JavaScript
+*HTML, CSS, JavaScript
