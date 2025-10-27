@@ -3,14 +3,16 @@
 ![emoji-game-output-v2](https://github.com/user-attachments/assets/c944e0d5-a004-4771-b0d4-ce83526680bc)
 Emoji Game is a fun memory challenge where players must click each emoji only once. The emojis shuffle after every click, testing your focus and memory. Try to score the highest without repeating any emoji!
 
-🕹️ How to Play:
-*Click each emoji once to earn points.
+🕹️ How to Play
 
-*Don’t click the same emoji twice — or the game resets!
+Click each emoji once to earn points.
 
-*The emojis shuffle after every click.
+Don’t click the same emoji twice — or the game resets!
 
-💡 Tech Used:
-*React JS
+The emojis shuffle after every click.
 
-*HTML, CSS, JavaScript
+💡 Tech Used
+
+React JS
+
+HTML, CSS, JavaScript
